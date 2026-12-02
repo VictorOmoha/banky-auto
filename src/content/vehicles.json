@@ -13,6 +13,7 @@
     "transmission": "Automatic",
     "drivetrain": "AWD",
     "fuelType": "Gasoline",
+    "titleStatus": "Rebuilt",
     "vin": "5FNYF8H62PB016673",
     "highlights": [],
     "featured": false,
@@ -35,7 +36,7 @@
       "car-mx62o9o814.jpg",
       "car-mx62o9qg15.jpg"
     ],
-    "updatedAt": "2026-12-02T12:23:20.723Z"
+    "updatedAt": "2026-12-02T12:24:54.021Z"
   },
   {
     "id": "passport2024",
